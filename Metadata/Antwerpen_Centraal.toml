@@ -12,6 +12,6 @@ factual = true
 difficulty = 3
 author = "Krizar"
 contributors = [ "Albert Ball",]
-version = "1.0.0"
+version = "1.0.1"
 release_date = "2021-09-30"
 signal_position = "left"
